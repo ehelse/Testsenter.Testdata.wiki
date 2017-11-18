@@ -1,3 +1,5 @@
+Her gis et kort introduksjon til ressursene du finner i TestdataApp.Common prosjektet. Det vil muligens være lettere å forstå disse ressursene dersom du kjører opp TestProject og ser hvordan disse felleskomponenetene fungerer. 
+
 ## Controllers ##
 Dette er controllerne som tar imot enten WebApi forespørsler (ApiController) eller asp-net mvc forespørsler (Controller). Noen av controllerne må utvides i ditt webapplikasjones-prosjekt for at de skal fungere fullverdig, mens andre kan brukes som de er.
 

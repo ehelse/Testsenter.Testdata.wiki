@@ -6,4 +6,6 @@ Hovedpoenger:
 - Data må regelmessig pushes til indeksen. Dette kan gjøres på forskjellige måter. Vi har god erfaring med å bruke WebJobs for dette, og kjøre disse hver natt. 
 
 
-Dette repo inneholder kode for å realisere webapplikasjonen. Prosjektet ditt må selv opprette en applikasjon, men kan gjenbruke komponentene i dette repo. Repo inneholder også kode for å laste opp og hente ut data fra Azure Search Service på en effektiv måte. 
+Dette repo inneholder kode for å realisere webapplikasjonen. "TestdataApp.Common" inneholder komponenter som kan brukes i webapplikasjonen. TestdataApp.ExampleProject er et fullverdig eksempelprosjekt, og her finnes også frontend app-en (app.js). 
+
+

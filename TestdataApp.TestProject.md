@@ -6,6 +6,8 @@ Dette prosjektet kan danne grunnlaget for å lage ditt eget prosjekt.
 Du må sannsynligvis endre hvor nuget-pakkene er lagret. Vi har lagret nuget-pakkene et bestemt sted i sourcecontrollen, men dette vil sannsynligvis ikke stemme for deg ("..\..\..\packages\"). Da må du endre i ExampleProject.csproj filen. 
 Kjør en nuget-restore for å være sikker på at referansene er korrekt ("Update-Package -reinstall -project ExampleProject")
 
+Du må også oppdatere referansen til Common i ExampleProject.sln. Denne står nå til "..\..\Common\Common.csproj", men dette er ikke riktig når du henter inn kilden fra GitHub. Riktig blir: "Testsenter.Testdata\Testsenter.Common\"
+
 Du må også kjøre en "npm install" i folderen hvor gulpfile.js finnes på din maskin. Har du ikke npm, må du installere det. Etter dette vil du se "node_modules" mappen. 
 
 Nå bør prosjektet kjøre. Merk at alle integrasjoner (databaser, index, brukeradministrering) er mocket ut. 
